@@ -6,5 +6,6 @@ Bilişim Güvenliği 1. sınıf öğrencisiyim. Siber güvenlik, ağ temelleri v
 * 🎯 **Kariyer Hedefim:** Sistem ve ağ güvenliği temellerimi güçlendirerek siber güvenlik operasyonları (SOC) ve sızma testi alanlarında yetkinlik kazanmak; edindiğim pratik deneyimleri gerçek dünya senaryolarına ve staj/iş süreçlerine aktarmak.
 * 📫 **TryHackMe Profilim:** [ey869603](https://tryhackme.com)
 
-![TryHackMe](https://amazonaws.com)
+[![TryHackMe](https://shields.io)](https://tryhackme.com)
+
 
