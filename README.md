@@ -7,5 +7,3 @@ Bilişim Güvenliği 1. sınıf öğrencisiyim. Siber güvenlik, ağ temelleri v
 
 [![TryHackMe](https://shields.io)](https://tryhackme.com)
 
-<p align="left"> <img src="https://komarev.com" alt="necati-emir" /> </p>
-
